@@ -1,124 +1,344 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Abin Subu, web developer in Kottayam, Kerala</title>
-  <meta name="description" content="Abin Subu is a web developer in Kottayam, Kerala, building responsive websites with JavaScript, React, PHP and WordPress.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;700&family=Anek+Malayalam:wght@600&display=swap">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Abin Subu, web developer in Kottayam, Kerala</title>
+    <meta name="description" content="Abin Subu is a web developer in Kottayam, Kerala, building responsive websites with HTML, CSS, JavaScript, PHP and WordPress.">
+    <meta name="theme-color" content="#173ded">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Abin Subu, web developer">
+    <meta property="og:description" content="Responsive websites with HTML, CSS, JavaScript, PHP and WordPress.">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Anek+Latin:wdth,wght@75..125,400..800&family=Anek+Malayalam:wght@600&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header wrap">
-    <a class="site-name" href="#main">Abin Subu</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <p class="greeting" lang="ml">നമസ്കാരം</p>
-        <h1>I build websites that fit every screen.</h1>
-        <p class="intro">I’m Abin, a web developer in Kottayam, Kerala. Try it on my skills list: change the screen size and watch the layout adapt.</p>
-
-        <!-- Shown by script.js, because the controls need JavaScript -->
-        <div class="controls" id="controls" hidden>
-          <div class="presets" role="group" aria-label="Screen size">
-            <button type="button" data-width="360">Phone</button>
-            <button type="button" data-width="720">Tablet</button>
-            <button type="button" data-width="1080">Desktop</button>
-          </div>
-          <label class="slider">
-            <span>Screen width: <output id="width-label"></output></span>
-            <input type="range" id="width" min="320" max="1080" step="10">
-          </label>
-        </div>
-
-        <div class="stage" id="stage">
-          <div class="screen" id="screen">
-            <h2>What I work with</h2>
-            <div class="skills">
-              <div class="skill-main">
-                <h3>Front end</h3>
-                <p>HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Tailwind CSS</p>
-              </div>
-              <div>
-                <h3>Back end and CMS</h3>
-                <p>PHP, WordPress, Node.js, Express, REST APIs</p>
-              </div>
-              <div>
-                <h3>Databases</h3>
-                <p>MySQL, MongoDB</p>
-              </div>
-              <div>
-                <h3>Tools</h3>
-                <p>Git, GitHub, VS Code, Postman, Figma, Chrome DevTools, Jest</p>
-              </div>
-              <div>
-                <h3>Deployment</h3>
-                <p>Vercel, Netlify</p>
-              </div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="header-logo">
+                <span class="header-role">Web developer in Kottayam, Kerala</span>
+                <a href="#main">Abin Subu</a>
             </div>
-          </div>
+            <nav class="header-nav" id="menu" aria-label="Main">
+                <ul>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-side">
+                <a class="main-btn" href="mailto:abinsubu34@gmail.com">Email me</a>
+                <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+            </div>
         </div>
-      </div>
-    </section>
+    </header>
 
-    <section class="wrap section" id="work">
-      <h2>Work</h2>
-      <div class="entry">
-        <div>
-          <h3>Lipi</h3>
-          <p class="when">JavaScript</p>
-        </div>
-        <p>A tool that turns Manglish into Malayalam script. It matches words by sound, so different spellings of the same word still work. <a href="https://abinsubudev.github.io/lipi/">Try Lipi</a> or <a href="https://github.com/abinsubudev/lipi">view its code</a>.</p>
-      </div>
-      <div class="entry">
-        <div>
-          <h3>Sevens</h3>
-          <p class="when">JavaScript, Bootstrap<br>Concept project</p>
-        </div>
-        <p>A booking page for a 7-a-side football turf. Pick a slot, split the cost, and drag players into a line-up you can save as an image. <a href="https://abinsubudev.github.io/sevens/">Try Sevens</a> or <a href="https://github.com/abinsubudev/sevens">view its code</a>.</p>
-      </div>
-      <div class="entry">
-        <div>
-          <h3>Junior Web Developer</h3>
-          <p class="when">Tisser Technologies, Kottayam<br>October 2024 to December 2026</p>
-        </div>
-        <p>I developed 56 responsive pages and features using HTML, CSS, JavaScript, PHP and WordPress, working with designers, back-end developers and clients to deliver projects on time.</p>
-      </div>
-      <div class="entry">
-        <div>
-          <h3>Bachelor of Computer Science</h3>
-          <p class="when">Ettumanoorappan College<br>2021 to 2024</p>
-        </div>
-        <p>My coursework included data structures, databases and web technologies.</p>
-      </div>
-      <div class="entry">
-        <div>
-          <h3>This website</h3>
-          <p class="when">HTML, CSS and JavaScript</p>
-        </div>
-        <p>A portfolio built without frameworks. The screen-size demo above uses CSS container queries. <a id="source-link" hidden>View the code on GitHub</a></p>
-      </div>
-    </section>
+    <main id="main">
+        <section class="hero-wrap" aria-label="Introduction">
+            <div class="container hero-name-holder">
+                <h1 class="hero-name" aria-label="Abin Subu"><span>Abin</span> <span>Subu</span></h1>
+            </div>
+            <div class="container hero-bottom">
+                <div class="row hero-row">
+                    <div class="col-lg-4 col-md-6 hero-item">
+                        <p class="hero-lead">I build websites that fit every screen.</p>
+                    </div>
+                    <div class="col-lg-3 col-md-6 hero-about hero-item">
+                        <p>I have two years of experience with HTML, CSS, JavaScript, PHP and WordPress.</p>
+                        <div class="hero-actions">
+                            <a class="main-btn main-btn-light" href="#projects">See projects</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-portrait">
+                <div class="portrait-holder">
+                    <img src="images/profile-hero.webp" width="1103" height="1020" alt="Portrait of Abin Subu">
+                    <img class="portrait-two-tone" src="images/profile-two-tone.webp" width="1103" height="1020" alt="">
+                </div>
+            </div>
+        </section>
 
-    <section class="contact" id="contact">
-      <div class="wrap">
-        <h2>Have a website in mind?</h2>
-        <p>Email me about a project or a role. I speak English, Hindi and Malayalam.</p>
-        <a class="email" href="mailto:abinsubu34@gmail.com">abinsubu34@gmail.com</a>
-      </div>
-    </section>
-  </main>
+        <section class="projects-wrap" id="projects">
+            <div class="container">
+                <div class="row section-intro">
+                    <div class="col-lg-7"><h2>Projects</h2></div>
+                    <div class="col-lg-5"><p>Three client websites. Pick a technology to see what it does on each one.</p></div>
+                </div>
 
-  <script src="script.js"></script>
+            </div>
+
+                <article class="project-wrap project-torino is-dark" id="la-torino">
+                    <div class="project-scroll">
+                        <div class="project-stage">
+                            <h3 class="container project-name name-short"><span>La</span> <span>Torino</span></h3>
+                            <div class="project-devices">
+                        <div class="laptop">
+                            <div class="laptop-screen"><img src="images/work/la-torino-desktop.webp" width="1280" height="2560" loading="lazy" alt="La Torino home page on a laptop"></div>
+                            <img class="device-frame" src="images/work/laptop-frame.webp" width="1840" height="1271" loading="lazy" alt="">
+                        </div>
+                        <div class="phone"><div class="phone-screen"><img src="images/work/la-torino-phone.webp" width="440" height="3949" loading="lazy" alt="La Torino home page on a phone"></div><img class="device-frame" src="images/work/phone-frame.webp" width="640" height="1264" loading="lazy" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <div class="row case-intro">
+                            <div class="col-lg-7">
+                                <p class="project-lead">An Italian restaurant in Calgary, with its menus, bookings and online ordering in one place.</p>
+                            </div>
+                            <div class="col-lg-5">
+                                <h4>What it needed</h4>
+                                <p class="case-need">Diners arrive with a few quick questions: what is on the menu, can I book a table, can I order in? Each answer needed to be a tap away, on a phone as much as on a desktop.</p>
+                                <a class="main-btn main-btn-light" href="https://latorino.ca/" target="_blank" rel="noopener">Visit latorino.ca</a>
+                            </div>
+                        </div>
+                        <div class="row case-shots">
+                            <figure class="col-lg-7 case-shot">
+                                <img src="images/work/la-torino-wide.webp" width="1140" height="550" loading="lazy" alt="La Torino gift card section">
+                                <figcaption>Gift cards get their own space on the home page and link straight to the ordering service.</figcaption>
+                            </figure>
+                            <figure class="col-lg-5 case-shot">
+                                <img src="images/work/la-torino-detail.webp" width="545" height="378" loading="lazy" alt="La Torino header with its reservation button">
+                                <figcaption>The reservation button stays in the header.</figcaption>
+                            </figure>
+                        </div>
+                        <div class="row case-details">
+                            <div class="col-lg-7">
+                                <h4>What was built</h4>
+                                <ul class="case-built">
+                                    <li>Separate pages for lunch, dinner, drinks and wine</li>
+                                    <li>A reservation button that stays in the header</li>
+                                    <li>Direct links to online ordering and gift cards</li>
+                                    <li>Dishes, events, gallery photos and reviews that staff can update in WordPress</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-5">
+                                <div class="project-stack">
+                                    <h4>Tech stack</h4>
+                                    <dl>
+                                        <dt>WordPress</dt><dd>Runs the site. Dishes, events, gallery photos and reviews each have their own content type.</dd>
+                                        <dt>PHP</dt><dd>A custom theme with its own page templates for the home page, menus and contact page.</dd>
+                                        <dt>JavaScript</dt><dd>Opens the mobile menu and drives the page interactions.</dd>
+                                        <dt>CSS</dt><dd>Custom styles for the cream and green look on top of the Bootstrap grid.</dd>
+                                        <dt>Bootstrap</dt><dd>The responsive grid behind every page.</dd>
+                                        <dt>Slick</dt><dd>The sliding customer reviews.</dd>
+                                        <dt>Contact Form 7</dt><dd>Sends enquiries from the site by email.</dd>
+                                        <dt>Toast</dt><dd>The restaurant’s ordering service, linked for takeout and gift cards.</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-wrap project-legends is-dark" id="legends">
+                    <div class="project-scroll">
+                        <div class="project-stage">
+                            <h3 class="container project-name name-long"><span>Legends</span> <span>of Rock</span></h3>
+                            <div class="project-devices">
+                        <div class="laptop">
+                            <div class="laptop-screen"><img src="images/work/legends-desktop.webp" width="1280" height="4178" loading="lazy" alt="Legends of Rock home page on a laptop"></div>
+                            <img class="device-frame" src="images/work/laptop-frame.webp" width="1840" height="1271" loading="lazy" alt="">
+                        </div>
+                        <div class="phone"><div class="phone-screen"><img src="images/work/legends-phone.webp" width="440" height="4400" loading="lazy" alt="Legends of Rock home page on a phone"></div><img class="device-frame" src="images/work/phone-frame.webp" width="640" height="1264" loading="lazy" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <div class="row case-intro">
+                            <div class="col-lg-7">
+                                <p class="project-lead">An online menswear store with bold type, large photography and a quick way to buy.</p>
+                            </div>
+                            <div class="col-lg-5">
+                                <h4>What it needed</h4>
+                                <p class="case-need">The store needed the attitude of a fashion campaign without slowing down the shopping. Finding a size and adding it to the cart had to stay simple.</p>
+                                <a class="main-btn main-btn-light" href="https://legendsofrock.in/" target="_blank" rel="noopener">Visit legendsofrock.in</a>
+                            </div>
+                        </div>
+                        <div class="row case-shots">
+                            <figure class="col-lg-7 case-shot">
+                                <img src="images/work/legends-wide.webp" width="1180" height="571" loading="lazy" alt="Legends of Rock collections: T-shirts, shirts, jeans and pants">
+                                <figcaption>Large photography leads shoppers into each collection.</figcaption>
+                            </figure>
+                            <figure class="col-lg-5 case-shot">
+                                <img src="images/work/legends-detail.webp" width="590" height="409" loading="lazy" alt="Two Legends of Rock product cards">
+                                <figcaption>Products can be added or saved without opening them.</figcaption>
+                            </figure>
+                        </div>
+                        <div class="row case-details">
+                            <div class="col-lg-7">
+                                <h4>What was built</h4>
+                                <ul class="case-built">
+                                    <li>Quick view and quick add, so shoppers can choose a size without leaving the page</li>
+                                    <li>Search that suggests products and collections as you type</li>
+                                    <li>Shop filters that update without a page reload</li>
+                                    <li>A wishlist, and an app-style bottom bar on phones</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-5">
+                                <div class="project-stack">
+                                    <h4>Tech stack</h4>
+                                    <dl>
+                                        <dt>WordPress</dt><dd>Manages the pages and products.</dd>
+                                        <dt>WooCommerce</dt><dd>Handles products, sizes, colours, cart and checkout.</dd>
+                                        <dt>PHP</dt><dd>A custom theme, plus the code behind search suggestions, filters, quick view and wishlist.</dd>
+                                        <dt>JavaScript</dt><dd>Quick add, quick view, live filters and page transitions.</dd>
+                                        <dt>CSS</dt><dd>The monochrome design, from the oversized headline to the product cards.</dd>
+                                        <dt>GSAP</dt><dd>The scroll and page-load animations.</dd>
+                                        <dt>Lenis</dt><dd>Smooth scrolling.</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-wrap project-elba" id="elba">
+                    <div class="project-scroll">
+                        <div class="project-stage">
+                            <h3 class="container project-name name-medium"><span>Elba</span> <span>Traders</span></h3>
+                            <div class="project-devices">
+                        <div class="laptop">
+                            <div class="laptop-screen"><img src="images/work/elba-desktop.webp" width="1280" height="3964" loading="lazy" alt="Elba Traders home page on a laptop"></div>
+                            <img class="device-frame" src="images/work/laptop-frame.webp" width="1840" height="1271" loading="lazy" alt="">
+                        </div>
+                        <div class="phone"><div class="phone-screen"><img src="images/work/elba-phone.webp" width="440" height="4682" loading="lazy" alt="Elba Traders home page on a phone"></div><img class="device-frame" src="images/work/phone-frame.webp" width="640" height="1264" loading="lazy" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <div class="row case-intro">
+                            <div class="col-lg-7">
+                                <p class="project-lead">A Kerala interior furnishing company with curtains, blinds, wallpaper and carpets to explore.</p>
+                            </div>
+                            <div class="col-lg-5">
+                                <h4>What it needed</h4>
+                                <p class="case-need">The range is wide, from curtain rods to carpets. Visitors needed to find the right category quickly, then get in touch about their own space.</p>
+                                <a class="main-btn main-btn-light" href="https://elbatraders.com/" target="_blank" rel="noopener">Visit elbatraders.com</a>
+                            </div>
+                        </div>
+                        <div class="row case-shots">
+                            <figure class="col-lg-7 case-shot">
+                                <img src="images/work/elba-wide.webp" width="1236" height="600" loading="lazy" alt="Elba Traders home page opening">
+                                <figcaption>The home page opens on a full-width video.</figcaption>
+                            </figure>
+                            <figure class="col-lg-5 case-shot">
+                                <img src="images/work/elba-detail.webp" width="570" height="395" loading="lazy" alt="Elba Traders collections list">
+                                <figcaption>Collections are listed by name, so the right one is easy to find.</figcaption>
+                            </figure>
+                        </div>
+                        <div class="row case-details">
+                            <div class="col-lg-7">
+                                <h4>What was built</h4>
+                                <ul class="case-built">
+                                    <li>A full-width video opening on the home page</li>
+                                    <li>A large menu that groups dozens of product categories</li>
+                                    <li>Category cards with starting prices</li>
+                                    <li>Enquiry forms and a WhatsApp contact</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-5">
+                                <div class="project-stack">
+                                    <h4>Tech stack</h4>
+                                    <dl>
+                                        <dt>WordPress</dt><dd>Manages the collections, news and testimonials.</dd>
+                                        <dt>PHP</dt><dd>A custom theme with templates for the collections and company pages.</dd>
+                                        <dt>JavaScript</dt><dd>The sliders, gallery and enquiry popup.</dd>
+                                        <dt>CSS</dt><dd>The warm palette and serif headlines, across every screen size.</dd>
+                                        <dt>GSAP</dt><dd>Animations that follow the scroll.</dd>
+                                        <dt>Swiper</dt><dd>Touch-friendly sliders.</dd>
+                                        <dt>Contact Form 7</dt><dd>Sends enquiries to the team.</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+        </section>
+
+        <section class="experience-wrap" id="experience">
+            <div class="container">
+                <h2>Experience</h2>
+                <article class="row experience-item">
+                    <div class="col-lg-3"><p class="experience-date">Oct 2024 to Dec 2026</p></div>
+                    <div class="col-lg-5">
+                        <h3>Junior web developer</h3>
+                        <p class="experience-place">Tisser Technologies, Kottayam</p>
+                    </div>
+                    <div class="col-lg-4"><p>Developed 56 responsive pages and features, working with designers, back-end developers and clients.</p></div>
+                </article>
+                <article class="row experience-item">
+                    <div class="col-lg-3"><p class="experience-date">2021 to 2024</p></div>
+                    <div class="col-lg-5">
+                        <h3>Bachelor of Computer Science</h3>
+                        <p class="experience-place">Ettumanoorappan College</p>
+                    </div>
+                    <div class="col-lg-4"><p>Coursework included data structures, databases and web technologies.</p></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="skills-wrap" id="skills">
+            <div class="container">
+                <h2>Skills</h2>
+                <dl>
+                    <div class="row skills-item skills-item-main">
+                        <dt class="col-lg-3">Used at work for two years</dt>
+                        <dd class="col-lg-9">HTML, CSS, JavaScript, PHP, WordPress</dd>
+                    </div>
+                    <div class="row skills-item">
+                        <dt class="col-lg-3">Front end</dt>
+                        <dd class="col-lg-9">TypeScript, React, Tailwind CSS</dd>
+                    </div>
+                    <div class="row skills-item">
+                        <dt class="col-lg-3">Back end</dt>
+                        <dd class="col-lg-9">Node.js, Express, REST APIs, MySQL, MongoDB</dd>
+                    </div>
+                    <div class="row skills-item">
+                        <dt class="col-lg-3">Tools</dt>
+                        <dd class="col-lg-9">Git, GitHub, VS Code, Postman, Figma, Chrome DevTools, Vercel, Netlify</dd>
+                    </div>
+                    <div class="row skills-item">
+                        <dt class="col-lg-3">Practices</dt>
+                        <dd class="col-lg-9">Responsive design, accessibility, performance, testing with Jest</dd>
+                    </div>
+                    <div class="row skills-item">
+                        <dt class="col-lg-3">Languages</dt>
+                        <dd class="col-lg-9">English, <span lang="ml">മലയാളം</span> (Malayalam), <span lang="hi">हिन्दी</span> (Hindi)</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="contact-wrap" id="contact">
+            <div class="container">
+                <h2>Have a website to build, or a role to fill?</h2>
+                <div class="contact-line">
+                    <a class="contact-email" href="mailto:abinsubu34@gmail.com">abinsubu34@gmail.com</a>
+                    <button class="main-btn main-btn-light copy-btn" type="button" hidden>Copy email address</button>
+                </div>
+                <p class="copy-status" role="status"></p>
+                <!-- Add your real profiles, then remove these comment marks
+                <p><a class="text-link" href="https://github.com/">GitHub</a> <a class="text-link" href="https://www.linkedin.com/in/">LinkedIn</a></p>
+                -->
+                <footer class="site-footer">
+                    <span>Abin Subu, Kottayam, Kerala</span>
+                    <a href="#main">Back to top</a>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

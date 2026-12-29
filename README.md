@@ -1,30 +1,18 @@
-# Abin Subu: portfolio website
+# Abin Subu portfolio
 
-My personal portfolio, built with HTML, CSS and JavaScript and hosted on GitHub Pages.
+A static portfolio site in plain HTML, CSS and JavaScript. There is no build step: open `index.html` in a browser.
 
-## Features
+- `index.html`: all the content
+- `css/style.css`: styles, in px, with the colours listed at the top
+- `js/main.js`: header and menu, tech stack buttons, copy email button and scroll animations
+- Bootstrap (layout) and GSAP (animation) load from a CDN, so the page needs an internet connection
+- `images/`: portrait and favicon
+- `images/work/`: project screenshots, one full-length page each for laptop (1280 px wide) and phone (440 px wide)
+- `images/work/laptop-frame.webp`, `images/work/phone-frame.webp`: the devices around them, with see-through screens
+- `images/work/*-wide.webp`, `images/work/*-detail.webp`: close-ups for the case studies
 
-- **Screen-size demo:** visitors can switch the skills panel between phone, tablet and desktop widths and watch the layout adapt
-- **Responsive layout** for phones, tablets and desktops
-- **Accessibility:** keyboard-friendly controls, visible focus styles, a skip link and reduced-motion support
-- **No frameworks or build step**
+## Publish with GitHub Pages
 
-## How the demo works
-
-`script.js` changes the width of the skills panel. CSS container queries in `style.css` then rearrange the content based on the panel's width instead of the browser window's.
-
-## Run it locally
-
-Download the files and open `index.html` in a browser.
-
-## Files
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | Page content |
-| `style.css` | Layout, colours and type |
-| `script.js` | Screen-size demo and source code link |
-
-## Contact
-
-Abin Subu, Kottayam, Kerala: [abinsubu34@gmail.com](mailto:abinsubu34@gmail.com)
+1. Push this folder to a GitHub repository.
+2. In the repository, open Settings, then Pages.
+3. Under "Build and deployment", choose "Deploy from a branch", then `main` and `/ (root)`.
