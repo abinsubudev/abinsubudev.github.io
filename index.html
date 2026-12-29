@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abin Subu, web developer in Kottayam, Kerala</title>
+  <meta name="description" content="Abin Subu is a web developer in Kottayam, Kerala, building responsive websites with JavaScript, React, PHP and WordPress.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;700&family=Anek+Malayalam:wght@600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="site-name" href="#main">Abin Subu</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="greeting" lang="ml">നമസ്കാരം</p>
+        <h1>I build websites that fit every screen.</h1>
+        <p class="intro">I’m Abin, a web developer in Kottayam, Kerala. Try it on my skills list: change the screen size and watch the layout adapt.</p>
+
+        <!-- Shown by script.js, because the controls need JavaScript -->
+        <div class="controls" id="controls" hidden>
+          <div class="presets" role="group" aria-label="Screen size">
+            <button type="button" data-width="360">Phone</button>
+            <button type="button" data-width="720">Tablet</button>
+            <button type="button" data-width="1080">Desktop</button>
+          </div>
+          <label class="slider">
+            <span>Screen width: <output id="width-label"></output></span>
+            <input type="range" id="width" min="320" max="1080" step="10">
+          </label>
+        </div>
+
+        <div class="stage" id="stage">
+          <div class="screen" id="screen">
+            <h2>What I work with</h2>
+            <div class="skills">
+              <div class="skill-main">
+                <h3>Front end</h3>
+                <p>HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Tailwind CSS</p>
+              </div>
+              <div>
+                <h3>Back end and CMS</h3>
+                <p>PHP, WordPress, Node.js, Express, REST APIs</p>
+              </div>
+              <div>
+                <h3>Databases</h3>
+                <p>MySQL, MongoDB</p>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>Git, GitHub, VS Code, Postman, Figma, Chrome DevTools, Jest</p>
+              </div>
+              <div>
+                <h3>Deployment</h3>
+                <p>Vercel, Netlify</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="work">
+      <h2>Work</h2>
+      <div class="entry">
+        <div>
+          <h3>Junior Web Developer</h3>
+          <p class="when">Tisser Technologies, Kottayam<br>October 2024 to December 2026</p>
+        </div>
+        <p>I developed 56 responsive pages and features using HTML, CSS, JavaScript, PHP and WordPress, working with designers, back-end developers and clients to deliver projects on time.</p>
+      </div>
+      <div class="entry">
+        <div>
+          <h3>Bachelor of Computer Science</h3>
+          <p class="when">Ettumanoorappan College<br>2021 to 2024</p>
+        </div>
+        <p>My coursework included data structures, databases and web technologies.</p>
+      </div>
+      <div class="entry">
+        <div>
+          <h3>This website</h3>
+          <p class="when">HTML, CSS and JavaScript</p>
+        </div>
+        <p>A portfolio built without frameworks. The screen-size demo above uses CSS container queries. <a id="source-link" hidden>View the code on GitHub</a></p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Have a website in mind?</h2>
+        <p>Email me about a project or a role. I speak English, Hindi and Malayalam.</p>
+        <a class="email" href="mailto:abinsubu34@gmail.com">abinsubu34@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
