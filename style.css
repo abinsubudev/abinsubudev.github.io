@@ -1,9 +1,9 @@
 :root {
-  --leaf: #0f5b3e;
-  --leaf-dark: #0a3f2b;
-  --mist: #e2f0e4;
-  --yellow: #f7c93e;
-  --ink: #12291f;
+  --navy: #00033d;
+  --blue: #0033ff;
+  --violet: #977dff;
+  --mist: #eaedf8;
+  --ink: #030812;
   --white: #ffffff;
 }
 
@@ -26,7 +26,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 
 .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
 
-.skip-link { position: absolute; left: -999px; padding: 0.75rem 1rem; background: var(--yellow); }
+.skip-link { position: absolute; left: -999px; padding: 0.75rem 1rem; background: var(--blue); color: var(--white); }
 .skip-link:focus { left: 1rem; top: 1rem; z-index: 1; }
 
 /* Header */
@@ -34,27 +34,28 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .site-header a { display: inline-block; padding: 0.6rem 0; text-decoration: none; }
 .site-header a:hover { text-decoration: underline; }
 .site-header nav { display: flex; gap: 1.5rem; }
-.site-name { font-weight: 700; }
+.site-name { color: var(--blue); font-weight: 700; }
+.entry a { color: var(--blue); }
 
 /* Hero */
-.hero { background: var(--leaf); color: var(--white); padding-block: clamp(2.5rem, 6vw, 4.5rem); }
-.hero :focus-visible { outline-color: var(--yellow); }
-.greeting { font: 600 1.5rem/1.4 "Anek Malayalam", sans-serif; color: var(--yellow); }
+.hero { background: radial-gradient(ellipse 70% 55% at 50% 112%, var(--violet), var(--blue) 45%, transparent) var(--navy); color: var(--white); padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.hero :focus-visible { outline-color: var(--violet); }
+.greeting { font: 600 1.5rem/1.4 "Anek Malayalam", sans-serif; color: var(--violet); }
 .hero h1 { max-width: 13ch; margin-block: 0.5rem 1.25rem; font-size: clamp(2.75rem, 8vw, 5.5rem); }
 .intro { max-width: 52ch; font-size: 1.25rem; }
 
 /* Screen-size demo */
 .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-top: 2.25rem; }
-.presets { display: flex; border: 2px solid var(--yellow); }
+.presets { display: flex; overflow: hidden; border: 2px solid var(--white); border-radius: 999px; }
 .presets button {
   min-height: 44px; padding: 0.4rem 1.1rem;
   border: 0; background: transparent; color: var(--white);
   font: inherit; font-weight: 600; cursor: pointer;
 }
-.presets button:hover { background: var(--leaf-dark); }
-.presets button[aria-pressed="true"] { background: var(--yellow); color: var(--ink); }
+.presets button:hover { background: var(--blue); }
+.presets button[aria-pressed="true"] { background: var(--white); color: var(--blue); }
 .slider { flex: 1 1 14rem; max-width: 24rem; }
-.slider input { display: block; width: 100%; height: 28px; margin: 0; accent-color: var(--yellow); cursor: ew-resize; }
+.slider input { display: block; width: 100%; height: 28px; margin: 0; accent-color: var(--violet); cursor: ew-resize; }
 output { font-variant-numeric: tabular-nums; }
 
 .stage { margin-top: 1.5rem; }
@@ -64,11 +65,11 @@ output { font-variant-numeric: tabular-nums; }
   padding: 1.75rem;
   background: var(--white);
   color: var(--ink);
-  border-right: 10px solid var(--yellow);
+  border-radius: 24px;
 }
 .screen h2 { margin-bottom: 1.25rem; font-size: 2rem; }
 .skills { display: grid; gap: 1.25rem; }
-.skill-main { padding: 1.25rem; background: var(--mist); }
+.skill-main { padding: 1.25rem; border-radius: 14px; background: var(--mist); }
 
 /* These respond to the demo screen's width, not the browser window's */
 @container (min-width: 520px) {
@@ -86,10 +87,11 @@ output { font-variant-numeric: tabular-nums; }
 .section h2, .contact h2 { font-size: clamp(2.25rem, 5vw, 3.25rem); }
 .entry { display: grid; gap: 0.75rem 3rem; margin-top: 2.5rem; }
 .entry > p { max-width: 58ch; }
-.when { color: #47614f; }
+.when { color: #4d5370; }
 
 /* Contact */
-.contact { background: var(--yellow); padding-block: clamp(3.5rem, 8vw, 6rem); }
+.contact :focus-visible { outline-color: var(--white); }
+.contact { background: var(--blue); color: var(--white); padding-block: clamp(3.5rem, 8vw, 6rem); }
 .contact p { margin-block: 1rem 1.5rem; }
 .email { display: inline-block; font-size: clamp(1.4rem, 5vw, 2.5rem); font-weight: 700; overflow-wrap: anywhere; }
 
